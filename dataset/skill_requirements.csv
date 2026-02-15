@@ -1,0 +1,81 @@
+Role,Required_Skills,Nice_To_Have_Skills,Emerging_Skills,Skill_Half_Life_Years
+Machine Learning Engineer,"Python,TensorFlow,PyTorch,ML Algorithms,Statistics","Cloud,Docker,Kubernetes","LLMs,Transformers,Multimodal AI",2.5
+AI Research Scientist,"Deep Learning,NLP,Computer Vision,Research,Mathematics","Reinforcement Learning,Ethics","AGI,Foundation Models,Neuroscience",2
+Data Scientist,"Python,Statistics,SQL,Machine Learning,Data Visualization","Big Data,Spark,R","AutoML,MLOps,Causal Inference",3
+Cloud Architect,"AWS,Azure,Cloud Design,Networking,Security","Kubernetes,Terraform,Cost Optimization","FinOps,Multi-Cloud,Edge Computing",3
+DevOps Engineer,"CI/CD,Docker,Kubernetes,Linux,Scripting","Terraform,Ansible,Monitoring","GitOps,Platform Engineering,Chaos Engineering",3
+Cybersecurity Analyst,"Network Security,Ethical Hacking,SIEM,Incident Response","Cloud Security,Compliance,Forensics","AI Security,Zero Trust,Quantum Cryptography",3
+Blockchain Developer,"Solidity,Ethereum,Smart Contracts,Cryptography","Web3,DeFi,NFTs","Layer 2,ZK-Proofs,Cross-chain",2.5
+Data Engineer,"SQL,Python,ETL,Spark,Data Modeling","Kafka,Airflow,Cloud","Real-time Processing,Data Mesh,Data Quality",3
+Site Reliability Engineer,"Linux,Python,Monitoring,Incident Management","Kubernetes,Observability,Automation","Platform Engineering,Chaos Engineering,AIOps",3
+Product Manager,"Product Strategy,Agile,Roadmapping,Analytics,Stakeholder Management","SQL,Design Thinking,Growth","AI Products,Web3,Platform Thinking",4
+Full Stack Developer,"JavaScript,React,Node.js,SQL,REST APIs","TypeScript,MongoDB,Docker","WebAssembly,Edge Functions,AI Integration",2.5
+Backend Developer,"Java/Python,REST APIs,Databases,Microservices","Docker,Message Queues,Caching","GraphQL,Serverless,Event-driven",3
+Frontend Developer,"React,JavaScript,CSS,HTML,Responsive Design","TypeScript,Next.js,State Management","Web Components,Progressive Enhancement,Accessibility",2.5
+Mobile App Developer,"Flutter/React Native,Mobile Design,APIs","Native Development,State Management","Cross-platform,AR,Offline-first",2.5
+UI/UX Designer,"Figma,User Research,Wireframing,Prototyping,Visual Design","Animation,Design Systems,Accessibility","AI-assisted Design,Voice UI,Spatial Design",3.5
+Software Engineer,"Programming,Data Structures,Algorithms,Version Control","System Design,Testing,Debugging","AI-assisted Coding,Distributed Systems",3
+Python Developer,"Python,Django/Flask,SQL,REST APIs","Testing,Docker,FastAPI","Async Programming,Type Hints,Performance",3
+Java Developer,"Java,Spring Boot,SQL,Maven/Gradle","Microservices,Testing,Design Patterns","GraalVM,Virtual Threads,Reactive",3.5
+Android Developer,"Kotlin,Android SDK,MVVM,Jetpack","Compose,Testing,Performance","Kotlin Multiplatform,Wear OS,Foldables",2.5
+iOS Developer,"Swift,SwiftUI,iOS SDK,MVVM","Combine,Testing,Core Data","Swift Concurrency,Vision Pro,Widgets",2.5
+AR/VR Developer,"Unity,C#,3D Graphics,ARKit/ARCore","Blender,Performance Optimization","Spatial Computing,WebXR,Haptics",2.5
+Game Developer,"Unity/Unreal,C++/C#,Game Design,Physics","Networking,AI,Optimization","Cloud Gaming,Metaverse,Procedural Generation",3
+IoT Engineer,"Embedded Systems,C/C++,Sensors,Networking","MQTT,Edge Computing,Security","AI on Edge,Digital Twins,5G IoT",3
+Embedded Engineer,"C/C++,RTOS,Hardware,Debugging","Assembly,FPGA,Power Optimization","Rust,AI on Edge,Safety-critical",4
+Network Engineer,"Networking,Cisco,Routing/Switching,CCNA","SD-WAN,Automation,Cloud Networking","Intent-based Networking,AI NOC,5G",4
+Database Administrator,"SQL,Database Management,Backup/Recovery,Performance Tuning","NoSQL,Replication,Cloud Databases","Autonomous Databases,Time Series,NewSQL",4
+Systems Engineer,"Linux,Networking,Troubleshooting,Scripting","Virtualization,Automation,Monitoring","Infrastructure as Code,Observability,AIOps",3.5
+QA Engineer,"Testing,Selenium,Test Automation,Bug Tracking","API Testing,Performance Testing,CI/CD","AI Testing,Shift-left,Test Data Management",3
+Technical Writer,"Technical Writing,Documentation,Tools,Communication","API Documentation,Video,Localization","Interactive Docs,AI-assisted Writing,Doc as Code",4
+Business Analyst,"Requirements Gathering,SQL,Excel,Process Modeling","Tableau,Agile,Stakeholder Management","Data Analysis,Product Analytics,No-code",4
+Solutions Architect,"Architecture Design,Cloud,Integration,Design Patterns","Security,Cost Optimization,Migration","Event-driven,Serverless,Domain-driven Design",4
+Integration Engineer,"APIs,Middleware,Integration Patterns,Troubleshooting","MuleSoft,ETL,Message Queues","Event-driven,GraphQL,API Gateways",3.5
+Performance Engineer,"Performance Testing,JMeter,Load Testing,Analysis","Scripting,Monitoring,Optimization","Chaos Engineering,Synthetic Monitoring,APM",3.5
+Automation Engineer,"Selenium,Python,Test Automation,CI/CD","API Testing,Performance,Framework Design","AI Testing,Codeless Automation,Visual Testing",3
+RPA Developer,"UiPath/Automation Anywhere,Process Automation,VBA","Python,OCR,AI/ML","Intelligent Automation,Process Mining,Hyperautomation",2.5
+Big Data Engineer,"Hadoop,Spark,Scala/Python,Data Modeling","Kafka,Hive,Cloud","Real-time Analytics,Data Lakehouse,Streaming",3
+ETL Developer,"ETL Tools,SQL,Data Warehousing,Scripting","Data Quality,Scheduling,Cloud","ELT,Data Mesh,Metadata Management",4
+BI Developer,"Tableau/PowerBI,SQL,Data Modeling,Dashboard Design","Python,DAX,Data Warehouse","Augmented Analytics,Embedded BI,Self-service",3.5
+SAP Consultant,"SAP Modules,ERP,Configuration,ABAP","Integration,Migration,Business Process","SAP S/4HANA,Cloud,AI in SAP",4
+Salesforce Developer,"Salesforce,Apex,Lightning,Administration","Integration,CPQ,Einstein","Hyperforce,Slack Integration,Flow",3
+ServiceNow Developer,"ServiceNow,JavaScript,ITSM,Workflows","Integration,CMDB,Automation","AI/ML,Virtual Agent,Low-code",3.5
+ERP Consultant,"ERP Systems,Business Process,Implementation,Training","Integration,Customization,Migration","Cloud ERP,AI in ERP,Industry 4.0",4
+Scrum Master,"Scrum,Agile,Facilitation,Coaching,Jira","Kanban,SAFe,Metrics","Agile at Scale,Product Management,Remote Leadership",5
+IT Consultant,"IT Strategy,Business Analysis,Project Management,Communication","Cloud,Security,Change Management","Digital Transformation,AI Strategy,Sustainability",5
+Technical Lead,"Leadership,Architecture,Mentoring,Code Review,Technical Strategy","Cloud,Design Patterns,Agile","Platform Engineering,Team Topologies,Staff+",5
+Engineering Manager,"Team Management,Hiring,Strategy,Budgeting,Communication","Technical Background,Agile,Metrics","Engineering Excellence,Developer Experience,OKRs",5
+Sales Engineer,"Technical Sales,Product Demo,Solution Design,Communication","Salesforce,Scripting,Networking","AI Products,Cloud,Value Engineering",4.5
+Security Engineer,"Security Testing,Penetration Testing,SIEM,Compliance","Cloud Security,Scripting,Forensics","Zero Trust,DevSecOps,Threat Intelligence",3
+Product Designer,"Product Design,Figma,User Research,Prototyping,Design Systems","Animation,Accessibility,Front-end","AI Design Tools,Voice,Spatial Design",3.5
+Digital Marketing Manager,"SEO,SEM,Analytics,Social Media,Content Strategy","Marketing Automation,CRO,Email","AI Marketing,Privacy,First-party Data",3
+Brand Manager,"Brand Strategy,Marketing,Communication,Analytics","Design,Social Media,Budget Management","Purpose-driven Marketing,Sustainability,Web3",4
+Social Media Manager,"Social Media,Content Creation,Analytics,Community Management","Design,Video,Advertising","AI Content,Short-form Video,Social Commerce",2.5
+SEO Specialist,"SEO,Google Analytics,Keyword Research,Content","Technical SEO,Link Building,Local","AI Search,Voice Search,E-E-A-T",2.5
+Content Strategist,"Content Strategy,Writing,SEO,Analytics","UX Writing,Design,Social","AI Writing,Conversational,Personalization",3
+Growth Hacker,"Analytics,Experimentation,Product,Marketing,SQL","Coding,Design,Psychology","AI Growth,PLG,Community-led Growth",3
+Customer Success Manager,"Customer Success,CRM,Communication,Problem-solving","Data Analysis,Product Knowledge,Training","Digital CS,AI,Product-led",4
+Account Manager,"Sales,Relationship Management,CRM,Communication","Negotiation,Product Knowledge,Analytics","Value Selling,Digital Engagement,AI",4.5
+HR Business Partner,"HR,Talent Management,Employee Relations,Change Management","Analytics,Compensation,L&D","People Analytics,AI in HR,Employee Experience",4.5
+Financial Analyst,"Finance,Excel,Financial Modeling,Analysis","SQL,Tableau,Forecasting","AI in Finance,ESG,Automation",4
+Investment Banker,"Finance,Financial Modeling,Valuation,M&A","Excel,PowerPoint,Relationship Management","Fintech,ESG,Digital Assets",5
+Chartered Accountant,"Accounting,Audit,Taxation,Compliance","Excel,ERP,Advisory","Automation,Data Analytics,ESG",5
+Operations Manager,"Operations,Process Improvement,Project Management,Leadership","Lean,Six Sigma,Analytics","Automation,Digital Ops,Sustainability",4.5
+Supply Chain Analyst,"Supply Chain,Analytics,Excel,Forecasting","SQL,Optimization,ERP","AI/ML,Blockchain,Sustainability",4
+Mechanical Engineer,"Mechanical Engineering,CAD,Manufacturing,Analysis","Simulation,Project Management,Automation","Additive Manufacturing,Digital Twin,Robotics",5
+Civil Engineer,"Civil Engineering,AutoCAD,Construction,Project Management","BIM,Structural Analysis,Surveying","Smart Cities,Sustainable Design,Digital Construction",5
+Electrical Engineer,"Electrical Engineering,Circuit Design,Power Systems,Troubleshooting","PLC,AutoCAD,Project Management","Renewable Energy,EV,IoT",5
+Chemical Engineer,"Chemical Engineering,Process Design,Safety,Optimization","Simulation,Project Management,Automation","Green Chemistry,Bio-processing,AI Process",5
+Biotech Research Scientist,"Biotechnology,Lab Techniques,Research,Analysis","Bioinformatics,Statistics,Publication","CRISPR,Synthetic Biology,AI in Bio",4
+Pharmaceutical Scientist,"Pharmacy,Drug Development,Quality,Regulations","Analytics,Project Management,R&D","Personalized Medicine,AI Drug Discovery,Biologics",4.5
+Clinical Research Associate,"Clinical Research,GCP,Monitoring,Documentation","Statistics,Medical Writing,EDC","Decentralized Trials,Digital Health,AI",4
+Medical Coder,"Medical Coding,ICD-10,CPT,Healthcare","Anatomy,Claims,Quality","AI Coding,Value-based Care,Interoperability",3.5
+Radiologist,"Radiology,Medical Imaging,Diagnosis,Patient Care","AI Imaging,Interventional,Research","AI Diagnosis,Molecular Imaging,Theranostics",6
+Dentist,"Dentistry,Patient Care,Diagnosis,Treatment","Orthodontics,Implants,Surgery","Digital Dentistry,AI Diagnosis,3D Printing",6
+Physiotherapist,"Physiotherapy,Rehabilitation,Patient Care,Exercise","Manual Therapy,Sports,Geriatric","Telehealth,Wearables,AI Recovery",5
+Nutritionist,"Nutrition,Diet Planning,Counseling,Health","Sports Nutrition,Clinical,Research","Personalized Nutrition,AI,Gut Microbiome",4
+Legal Counsel,"Law,Contracts,Compliance,Litigation","Corporate,IP,Employment","Legal Tech,AI,Data Privacy",6
+Compliance Officer,"Compliance,Regulations,Risk,Auditing","Finance,Law,Project Management","RegTech,AI Compliance,ESG",5
+Risk Analyst,"Risk Management,Analytics,Finance,Modeling","Statistics,Excel,Regulations","AI Risk,Cyber Risk,Climate Risk",4.5
+Actuary,"Actuarial Science,Statistics,Finance,Modeling","Programming,Communication,Business","AI/ML,Climate,Cyber Insurance",5
+Underwriter,"Underwriting,Risk Assessment,Insurance,Analysis","Sales,Regulations,Communication","AI Underwriting,Usage-based,Cyber",4.5

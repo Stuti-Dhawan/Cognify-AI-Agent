@@ -1,0 +1,81 @@
+Role,Five_Year_Growth_Percent,Demand_Level,Market_Saturation,Automation_Risk,Future_Outlook
+Machine Learning Engineer,95,Very High,Low,Low,Excellent
+AI Research Scientist,98,Very High,Very Low,Very Low,Excellent
+Data Scientist,92,Very High,Medium,Low,Excellent
+Cloud Architect,93,Very High,Low,Low,Excellent
+DevOps Engineer,90,Very High,Medium,Medium,Very Good
+Cybersecurity Analyst,88,Very High,Low,Very Low,Excellent
+Blockchain Developer,85,High,Low,Low,Very Good
+Data Engineer,90,Very High,Medium,Low,Excellent
+Site Reliability Engineer,88,High,Low,Low,Very Good
+Product Manager,80,High,Medium,Low,Very Good
+Full Stack Developer,78,High,High,Medium,Good
+Backend Developer,75,High,High,Medium,Good
+Frontend Developer,72,High,High,Medium,Good
+Mobile App Developer,75,High,Medium,Medium,Good
+UI/UX Designer,70,High,Medium,Low,Good
+Software Engineer,68,High,High,Medium,Good
+Python Developer,70,High,High,Medium,Good
+Java Developer,65,Medium,High,Medium,Moderate
+Android Developer,68,Medium,Medium,Medium,Good
+iOS Developer,70,High,Medium,Medium,Good
+AR/VR Developer,82,High,Low,Low,Very Good
+Game Developer,65,Medium,Medium,Medium,Moderate
+IoT Engineer,75,High,Medium,Medium,Good
+Embedded Engineer,68,Medium,Medium,Medium,Good
+Network Engineer,60,Medium,Medium,High,Moderate
+Database Administrator,58,Medium,High,High,Moderate
+Systems Engineer,55,Medium,High,High,Moderate
+QA Engineer,52,Medium,High,High,Moderate
+Technical Writer,48,Low,Medium,Medium,Moderate
+Business Analyst,60,Medium,High,Medium,Moderate
+Solutions Architect,75,High,Medium,Low,Good
+Integration Engineer,65,Medium,Medium,Medium,Good
+Performance Engineer,70,Medium,Medium,Medium,Good
+Automation Engineer,72,High,Medium,Medium,Good
+RPA Developer,78,High,Medium,High,Good
+Big Data Engineer,85,Very High,Medium,Low,Very Good
+ETL Developer,62,Medium,High,Medium,Moderate
+BI Developer,68,High,High,Medium,Good
+SAP Consultant,55,Medium,High,Medium,Moderate
+Salesforce Developer,70,High,Medium,Medium,Good
+ServiceNow Developer,68,Medium,Medium,Medium,Good
+ERP Consultant,58,Medium,High,Medium,Moderate
+Scrum Master,65,Medium,Medium,Low,Good
+IT Consultant,62,Medium,High,Medium,Moderate
+Technical Lead,68,Medium,Medium,Low,Good
+Engineering Manager,65,Medium,Medium,Low,Good
+Sales Engineer,60,Medium,Medium,Medium,Moderate
+Security Engineer,85,Very High,Low,Very Low,Excellent
+Product Designer,75,High,Medium,Low,Good
+Digital Marketing Manager,70,High,High,Medium,Good
+Brand Manager,58,Medium,High,Medium,Moderate
+Social Media Manager,65,Medium,High,Medium,Good
+SEO Specialist,62,Medium,High,High,Moderate
+Content Strategist,60,Medium,Medium,Medium,Moderate
+Growth Hacker,75,High,Medium,Low,Good
+Customer Success Manager,68,Medium,Medium,Low,Good
+Account Manager,60,Medium,High,Medium,Moderate
+HR Business Partner,55,Medium,High,Low,Moderate
+Financial Analyst,58,Medium,High,Medium,Moderate
+Investment Banker,55,Medium,High,Low,Moderate
+Chartered Accountant,50,Medium,High,Medium,Moderate
+Operations Manager,60,Medium,High,Medium,Moderate
+Supply Chain Analyst,65,Medium,Medium,Medium,Good
+Mechanical Engineer,48,Low,High,High,Moderate
+Civil Engineer,45,Low,High,High,Low
+Electrical Engineer,52,Medium,High,Medium,Moderate
+Chemical Engineer,50,Low,High,Medium,Moderate
+Biotech Research Scientist,68,Medium,Medium,Low,Good
+Pharmaceutical Scientist,62,Medium,Medium,Medium,Good
+Clinical Research Associate,60,Medium,Medium,Medium,Moderate
+Medical Coder,55,Medium,High,High,Moderate
+Radiologist,52,Medium,Medium,Low,Moderate
+Dentist,48,Low,High,Low,Moderate
+Physiotherapist,50,Low,Medium,Low,Moderate
+Nutritionist,58,Medium,Medium,Medium,Moderate
+Legal Counsel,55,Medium,High,Low,Moderate
+Compliance Officer,60,Medium,Medium,Low,Moderate
+Risk Analyst,65,Medium,Medium,Medium,Good
+Actuary,60,Medium,Low,Low,Good
+Underwriter,52,Medium,High,High,Moderate
