@@ -57,6 +57,14 @@ st.markdown("""
         text-align: center;
         margin: 20px 0;
     }
+    /* Hide Streamlit branding */
+    #MainMenu {visibility: hidden;}
+    footer {visibility: hidden;}
+    header {visibility: hidden;}
+    /* Hide Deploy button */
+    .stDeployButton {display: none;}
+    /* Hide hamburger menu (three dots) */
+    button[kind="header"] {display: none;}
 </style>
 """, unsafe_allow_html=True)
 
@@ -98,7 +106,7 @@ def show_mascot_message(message, emotion="neutral"):
 # Header with Owl - Centered
 col1, col2, col3 = st.columns([1, 1, 1])
 with col2:
-    st.image("owl.png", width=200)
+    st.image("owl.png", width=150)
 
 # Add some spacing
 st.markdown("<br>", unsafe_allow_html=True)
